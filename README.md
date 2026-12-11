@@ -1,34 +1,39 @@
-# [PACKAGE_NAME] 
+# 3CPIO 
 
-[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://packer.radova/[PACKAGE_NAME])
-[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/issues)
-[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/[REPO_TARGET]/tracker/discussions/landing)
+[![Guides](https://img.shields.io/badge/Documentation-packer.radova-0969DA?style=for-the-badge)](https://radova-packs.github.io/3cpio)
+[![Report](https://img.shields.io/badge/Report-Issue-CF222E?style=for-the-badge)](https://github.com/radova-packs/tracker/issues)
+[![Forum](https://img.shields.io/badge/Forum-Discussion-2DA44E?style=for-the-badge)](https://github.com/radova-packs/tracker/discussion)
 
 **DESCRIPTION**  
 
-[PACKAGE_DESCRIPTOR]
+Manage Linux kernel initramfs cpio files written in Rust
 
 
 **OVERVIEW**
 
 | Meta              | Description       |
 |-------------------|-------------------|
-| Architecture      | [ARCH_DATA]       |   
-| Repository        | [REPO_DATA]       |
-| Upstream          | [UPST_DATA]       |   
-| License(s)        | [LICE_DATA]       |   
-| Maintainers       | [MAIN_DATA]       |   
-| Package Size      | [SIZE_DATA]       |   
-| Installed Sise    | [INST_DATA]       |   
-| Last Buid         | [LAST_DATA]       |    
-| Last Updated      | [UPDT_DATA]       |   
-| Signature Date    | [SIGN_DATA]       | 
+| Architecture      | x86_64       |   
+| Repository        | Extra       |
+| Upstream          | https://github.com/bdrung/3cpio       |   
+| License(s)        | ISC       |   
+| Maintainers       | Al Muhdil Karim       |   
+| Package Size      | 255.9 KB       |   
+| Installed Sise    | 585.7 KB       |   
+| Last Buid         | 2026-02-15 09:26 UTC       |    
+| Last Updated      | 2026-02-15 09:29 UTC       |   
+| Signature Date    | 2026-02-15 09:27 UTC       | 
 
 **DEPENDENCIES**
 
-| Main              | Make                | Optional              | Check               | Required     | 
-|-------------------|---------------------|-----------------------| --------------------| -------------|
-| [DEPS_DATA]       | [MAKE_DATA]         |  [OPTS_DATA]          | [CHECK_DATA]        | [REQS_DATA]  |
+| Main   | Make        | Optional | Check | Required |
+|--------|-------------|----------|-------|----------|
+| glibc  | asciidoctor | bzip2    | None  | dracut   |
+| libgcc | git         | lz4      |       |          |
+|        | rust        | lzop     |       |          |
+|        |             | pigz     |       |          |
+|        |             | xz       |       |          |
+|        |             | zstd     |       |          |
 
 
 
